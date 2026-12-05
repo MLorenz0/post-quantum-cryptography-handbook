@@ -4,7 +4,7 @@ An independent educational handbook and practical laboratory for understanding, 
 
 **Project lead, technical editor and experimental validation:** Moises Lorenzo Leon
 
-**Edition:** 1.0.0 (proposed initial release, 2026)
+**Edition:** 1.0.0 (2026)
 
 ## The handbook
 
@@ -50,7 +50,7 @@ python check_environment.py
 python test_mlkem.py
 ```
 
-The native liboqs dependency must be installed or built as described in A.1; the Python requirements alone do not guarantee a working native installation. Use the versions recorded in the reference environment and the handbook if they differ from the illustrative commands above.
+The native liboqs dependency must be installed or built as described in Section 2 of the Volume 2 book; the Python requirements alone do not guarantee a working native installation. Use the versions recorded in the reference environment and the handbook if they differ from the illustrative commands above.
 
 Run a first example from the repository root:
 
