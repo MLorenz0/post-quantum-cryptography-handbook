@@ -1,0 +1,3 @@
+configuration,client_hello_bytes,server_hello_bytes,combined_hello_bytes
+Classical,226,122,348
+Hybrid,1402,1210,2612

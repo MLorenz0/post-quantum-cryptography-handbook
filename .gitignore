@@ -1,0 +1,151 @@
+# ==================================================
+# Post-Quantum Cryptography in Industrial
+# and Embedded Systems
+#
+# Laboratory repository - Git ignore configuration
+# ==================================================
+
+# --------------------------------------------------
+# Python virtual environments
+# --------------------------------------------------
+
+.venv/
+venv/
+env/
+
+# --------------------------------------------------
+# Python cache and generated files
+# --------------------------------------------------
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --------------------------------------------------
+# Native cryptographic libraries and build artifacts
+# --------------------------------------------------
+
+/native/
+build/
+dist/
+*.so
+*.so.*
+*.o
+*.a
+*.egg-info/
+
+# --------------------------------------------------
+# A.2 - ML-KEM generated cryptographic material
+# --------------------------------------------------
+
+/results/mlkem_exchange/
+
+# --------------------------------------------------
+# A.3 - ML-DSA generated cryptographic material
+# --------------------------------------------------
+
+/results/mldsa_exchange/
+
+# --------------------------------------------------
+# A.5 - Post-Quantum Encryption
+# --------------------------------------------------
+
+/results/pqc_keys/
+/results/firmware.pqce
+/results/firmware_recovered.bin
+
+# --------------------------------------------------
+# A.7 - Hybrid Digital Signatures
+# --------------------------------------------------
+
+/lab/
+
+# --------------------------------------------------
+# Generated test firmware
+# --------------------------------------------------
+
+/test_firmware/firmware.bin
+
+# --------------------------------------------------
+# A.8 - TLS certificates and network captures
+# --------------------------------------------------
+
+/tls-lab/certs/*
+!/tls-lab/certs/server.ext
+
+/tls-lab/captures/
+
+# --------------------------------------------------
+# Additional cryptographic material protection
+# --------------------------------------------------
+
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.csr
+*.srl
+
+private_key*
+secret_key*
+shared_secret*
+signing_keys*
+trusted_keys*
+public_key*
+
+# --------------------------------------------------
+# TLS session secrets and network captures
+# --------------------------------------------------
+
+*keylog*
+*tls_secrets*
+SSLKEYLOGFILE
+*.pcap
+*.pcapng
+
+# --------------------------------------------------
+# Generated encrypted and signed packages
+# --------------------------------------------------
+
+*.pqce
+*.pqch
+*.pqfs
+
+# --------------------------------------------------
+# Local configuration and credentials
+# --------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+# --------------------------------------------------
+# Temporary files and logs
+# --------------------------------------------------
+
+*.tmp
+*.log
+*.bak
+*.swp
+*~
+
+# --------------------------------------------------
+# IDE configuration
+# --------------------------------------------------
+
+.vscode/
+.idea/
+
+# --------------------------------------------------
+# Operating system files
+# --------------------------------------------------
+
+.DS_Store
+Thumbs.db

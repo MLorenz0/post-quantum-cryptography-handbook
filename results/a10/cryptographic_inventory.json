@@ -1,0 +1,90 @@
+{
+    "inventory_type": "Educational cryptographic inventory",
+    "generated_utc": "2026-12-05T20:27:32.385188+00:00",
+    "application": "CryptoAgilityDemo",
+    "policy": {
+        "encryption": "AES-256-GCM",
+        "key_derivation": "HKDF-SHA384",
+        "key_establishment": "X25519+ML-KEM-768",
+        "profile": "hybrid",
+        "signature": "ECDSA-P256+ML-DSA-65",
+        "version": 2
+    },
+    "libraries": [
+        {
+            "name": "liboqs",
+            "version": "0.16.0"
+        },
+        {
+            "name": "liboqs-python",
+            "version": "0.16.0.1"
+        },
+        {
+            "name": "cryptography",
+            "version": "51.0.0"
+        }
+    ],
+    "cryptographic_assets": [
+        {
+            "name": "X25519",
+            "function": "key_establishment",
+            "available": true,
+            "selected": false
+        },
+        {
+            "name": "ML-KEM-768",
+            "function": "key_establishment",
+            "available": true,
+            "selected": false
+        },
+        {
+            "name": "X25519+ML-KEM-768",
+            "function": "key_establishment",
+            "available": true,
+            "selected": true
+        },
+        {
+            "name": "ECDSA-P256",
+            "function": "digital_signature",
+            "available": true,
+            "selected": false
+        },
+        {
+            "name": "ML-DSA-65",
+            "function": "digital_signature",
+            "available": true,
+            "selected": false
+        },
+        {
+            "name": "ECDSA-P256+ML-DSA-65",
+            "function": "digital_signature",
+            "available": true,
+            "selected": true
+        },
+        {
+            "name": "AES-256-GCM",
+            "function": "authenticated_encryption",
+            "available": true,
+            "selected": true
+        },
+        {
+            "name": "HKDF-SHA384",
+            "function": "key_derivation",
+            "available": true,
+            "selected": true
+        },
+        {
+            "name": "SHA-384",
+            "function": "transcript_hashing",
+            "available": true,
+            "selected": true
+        }
+    ],
+    "limitations": [
+        "Not a complete cryptographic inventory",
+        "No CycloneDX schema conformance claimed",
+        "Provider availability is not security validation",
+        "Transitive dependencies require separate discovery",
+        "Private keys and shared secrets are excluded"
+    ]
+}

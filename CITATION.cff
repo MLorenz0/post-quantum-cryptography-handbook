@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this handbook or laboratory, please cite it using the metadata below."
+title: "Post-Quantum Cryptography in Industrial and Embedded Systems"
+type: software
+authors:
+  - name: "Moises Lorenzo Leon"
+version: "1.0.0"
+abstract: "An AI-assisted, technically reviewed educational handbook and practical laboratory covering post-quantum cryptography, hybrid approaches, industrial and embedded systems, and cryptographic migration."
+keywords:
+  - post-quantum cryptography
+  - industrial cybersecurity
+  - embedded systems
+  - cryptographic agility
+  - ML-KEM
+  - ML-DSA
+  - SLH-DSA
+license:
+  - MIT
+  - CC-BY-4.0
