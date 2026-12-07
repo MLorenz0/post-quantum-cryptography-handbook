@@ -1,20 +1,35 @@
 # Changelog
 
+All notable changes to the Post-Quantum Cryptography Handbook project will be documented in this file.
+
+The versioning scheme is inspired by Semantic Versioning.
+
 ## [Unreleased]
+
+No changes currently scheduled.
+
+## [1.0.1] - 2026-12-07
+
+### Fixed
+
+- Corrected a minor formatting issue in Volume I — Theoretical Foundations.
+- Regenerated and validated the corresponding PDF to ensure correct image rendering.
+
+Volume II, technical content, source code and experimental results remain unchanged.
+
+## [1.0.0] - 2026-12-06
 
 ### Added
 
-- Two-volume handbook covering PQC theory and practical implementation.
-- Laboratory examples A.1–A.10, benchmark scripts and reference results.
-- Repository documentation, citation metadata and licensing notices.
-- Ignore rules for generated cryptographic material and local artifacts.
-
-### Fixed during pre-release validation
-
-- Documented the need for a separate PQ-capable OpenSSL 3.5 installation for A.8.
-- Addressed import-time execution in the TLS negotiation test module by placing scenario execution under a main guard.
-- Added `SO_REUSEADDR` to the TLS port availability check to support repeated local test scenarios.
-
-## Planned initial release: 1.0.0
-
-The release date and tag will be recorded after the clean-clone and publication checks are complete.
+- Initial public release of the Post-Quantum Cryptography Handbook.
+- Volume I — Theoretical Foundations.
+- Volume II — Practical Implementations.
+- Ten practical laboratories covering post-quantum cryptographic algorithms, hybrid cryptographic approaches, TLS 1.3, performance benchmarking and cryptographic agility.
+- Python source code and experimental benchmark results.
+- Technical diagrams in PNG and SVG formats.
+- Installation instructions and environment configuration.
+- Experimental validation documentation.
+- Academic citation information (CITATION.cff).
+- Errata tracking documentation (ERRATA.md).
+- MIT License for source code.
+- Creative Commons Attribution 4.0 International License (CC BY 4.0) for books, documentation and diagrams, to the extent that applicable rights exist and can be licensed.
